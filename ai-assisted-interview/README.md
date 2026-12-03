@@ -1,4 +1,4 @@
-# Scale AI New Grad Onsite Prep: Debugging + Backend Practicals
+New Debugging Style + Backend Practical Type Questions :0 wow so fun
 
 Mock rounds built around the "Trip Planner" prep doc. Both rounds: **no AI** (web search OK in backend).
 
