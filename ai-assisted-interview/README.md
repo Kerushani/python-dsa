@@ -77,7 +77,7 @@ idempotency keys on writes, no bare `except:`, `logging` instead of stray prints
 1. **Debugging run:** do a timed attempt. Then tell me (in chat) what you fixed and why, in the
    symptom → cause → fix form. I'll grade the explanation like an interviewer and ask follow-ups.
 2. **Backend run:** do a timed attempt. Then ask me to review `starter.py`. I'll review it as a
-   Scale interviewer would (correctness, resilience, structure) and run it against the server.
+   interviewer would (correctness, resilience, structure) and run it against the server.
 3. **Mock follow-ups:** ask me to "be the interviewer" for the follow-up questions at the bottom of `TASKS.md`.
 4. **Second round:** ask me for a fresh buggy repo or a new API in a different domain, so you aren't just
    remembering this one.

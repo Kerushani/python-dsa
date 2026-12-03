@@ -57,7 +57,7 @@ def affected_bookings(client, flight_id):
 
     API calls this makes:
       GET /v1/bookings, ONE call. It's not paginated (checked API_DOCS.md), so I filter client-side.
-      Scale note: fine for a mock. In production I'd want a server-side filter
+       note: fine for a mock. In production I'd want a server-side filter
       (GET /v1/bookings?flight_id=...) instead of downloading every booking.
 
     Plan:
